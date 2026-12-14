@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Redundancy Removal System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Data Redundancy Removal System</h1>
+
+    <p>Enter your details to check duplicate data.</p>
+
+    {% if message %}
+    <p>{{ message }}</p>
+    {% endif %}
+
+    <form method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone"
+               placeholder="Enter your phone number"
+               pattern="[0-9]{10}"
+               maxlength="10" required>
+
+        <button type="submit">Submit Data</button>
+
+    </form>
+
+    <br>
+
+    <button type="button"
+            onclick="window.location.href='/records'">
+        View Saved Records
+    </button>
+
+</div>
+
+</body>
+</html>

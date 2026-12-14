@@ -1,0 +1,37 @@
+# DATA REDUNDANCY REMOVAL SYSTEM
+
+## 1. Project Objective
+The main objective of this project is to identify and prevent duplicate user records. It stores only unique records in the database and reduces unnecessary data repetition.
+
+## 2. Technologies Used
+- Frontend: HTML, CSS
+- Backend: Python (Flask)
+- Database: SQLite
+- Code Editor: Visual Studio Code
+
+## 3. Project Features
+1. User registration form.
+2. Email validation.
+3. Phone number validation.
+4. Duplicate email detection.
+5. Duplicate phone number detection.
+6. Storage of unique user records.
+7. Display of saved records.
+
+## 4. Working Process
+1. User enters name, email and phone number.
+2. The system validates the entered details.
+3. Python checks the database for existing email or phone numbers.
+4. If duplicate data exists, the system displays a warning.
+5. If the data is unique, it is stored in SQLite.
+6. Saved records are displayed on the website.
+
+## 5. Advantages
+- Reduces duplicate records.
+- Saves database storage.
+- Improves data organization.
+- Provides simple user interaction.
+- Prevents repeated email and phone records.
+
+## 6. Conclusion
+The Data Redundancy Removal System successfully identifies duplicate email addresses and phone numbers and stores unique user records using Python, Flask and SQLite.
